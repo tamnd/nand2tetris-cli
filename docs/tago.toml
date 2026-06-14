@@ -1,0 +1,10 @@
+title       = "n2t"
+baseURL     = "https://nand2tetris-cli.tamnd.com/"
+description = "Browse Nand to Tetris computer-building course"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/nand2tetris-cli"
